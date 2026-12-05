@@ -13,3 +13,4 @@ A business pitch deck demonstrating visual communication, branding, and persuasi
 ## Adobe Training & Badges
 
 Training and credentials earned through Adobe, demonstrating my skills in visual design, digital content creation, and professional business communication.
+Training completed: November 11th, 2026. [This is my badge](https://www.credly.com/badges/394b696e-73ba-4c78-8a62-9e87cf69f89d/public_url)
