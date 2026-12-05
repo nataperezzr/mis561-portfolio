@@ -10,7 +10,6 @@ A visual work sample focused on communicating data-driven insights through clear
 
 A business pitch deck demonstrating visual communication, branding, and persuasive storytelling.
 
-
 ## Adobe Training & Badges
 
 Training and credentials earned through Adobe, demonstrating my skills in visual design, digital content creation, and professional business communication.
