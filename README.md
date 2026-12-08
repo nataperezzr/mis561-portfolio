@@ -11,7 +11,7 @@ This portfolio showcases my experience using Tableau, Excel, Power BI, Adobe Exp
 [Tableau Public](https://public.tableau.com/app/profile/natalia3739) | [LinkedIn](https://www.linkedin.com/in/natalia-perez-rojas/)
 
 
-## Featured Work
+# Featured Work
 
 ### Pilot the Wildcat Rewards offer in Texas: 68 customers qualify
 
@@ -53,8 +53,9 @@ This portfolio showcases my experience using Tableau, Excel, Power BI, Adobe Exp
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/OrderAnalysis_17897558117740/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
+---
 
-## More Work
+# More Work
 This includes other  projects from my Data Visualization course. 
 
 **Southwest Office Solutions – Profitability Analysis:** Analyzed profitability across product subcategories and geographic regions to identify opportunities for margin recovery. [This is the Dashboard](https://public.tableau.com/app/profile/natalia3739/viz/E-CommerceProfitabilityAnalysis_17893370876800/ExploratoryDashboard)
@@ -81,7 +82,8 @@ My remaining gap is that I have not yet maintained a Power BI report that other 
 
 ## Adobe Express Certiifications and Samples
 
-Nov 2, 2026 · Data Storytelling with Adobe Express
+**Nov 2, 2026 · Data Storytelling with Adobe Express**
+
 Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions: raise the Inside Sales eligibility threshold to $4,000 and move the 264 accounts with $2,000–$3,999 in revenue to Self-Serve.
 
 [Work sample (PDF)](https://github.com/nataperezzr/mis561-portfolio/blob/6aa3132b31e428adefb321c8d777caa6bf58a73b/adobe/perezrojas-data-storytelling.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:7413c116-ea16-5165-9d75-d9bbb69eaf40?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
@@ -92,7 +94,7 @@ Training completed: November 2nd, 2026. [This is my badge](https://www.credly.co
 
 
 
-Nov 11, 2026 · Product Pitch with Generative AI in Adobe Express
+**Nov 11, 2026 · Product Pitch with Generative AI in Adobe Express**
 
 Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve a six-week first phase to test a $4,000 Inside Sales threshold before moving 264 low revenue accounts to Self-Serve.
 
@@ -105,7 +107,7 @@ Training completed: November 11th, 2026. [This is my badge](https://www.credly.c
 
 
 
-November 21, 2026 · Brand Standard Application in Tableau
+**November 21, 2026 · Brand Standard Application in Tableau**
 
 Rebranded an IMDb exploratory dashboard and developed an explanatory dashboard for IMDb Originals to answer:Do
 non-English-language movies earn ratings and engagement comparable to English-language movies, and which languages are growing? 
