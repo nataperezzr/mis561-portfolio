@@ -54,7 +54,7 @@ This portfolio showcases my experience using Tableau, Excel, Power BI, Adobe Exp
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/OrderAnalysis_17897558117740/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
-##More Work
+## More Work
 This includes other  projects from my Data Visualization course. 
 
 The assignment Initial E-Commerce Profitability Analysis, developing a basic profitability set of dashboards and explaining my design. [This is the Dashboard](https://public.tableau.com/app/profile/natalia3739/viz/E-CommerceProfitabilityAnalysis_17893370876800/ExploratoryDashboard)
@@ -62,6 +62,9 @@ If I were doing this again, I would have spent more time reading through the dat
 
 The assignment Account Profitability and Service Tiers, creating a set of dashboards and providing a recommendation for rebuilding the account service policy for FY2026. [This is the Dashboard](https://public.tableau.com/views/OrderAnalysis_17897558117740/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 If I were doing this again, I would have tried to get more information on Inside Sales by creating more calculated fields to understand it's behavior better.
+
+
+## Power BI Certifications and Visualizations
 
 MIS561, Power BI Introduction Certification, Completed September 23rd: https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 Power BI provides automatic date hierarchies and fields categorized by year, month, etc. In flex 4, I manually created Order Year and Order Month columns from the Order Dates so that it was easier to organize data by specific sales periods. Next time, I would use Power BI because it allows me to drill down levels without needing to manually separate them. This would also allow me to explore other patterns in the data and reach more specific conclusions. Likewise, Power BI automatically cross-filters visuals when selecting a specific value. In flex 4, I had to manually select the list of visuals that needed to be updated to show certain views.
@@ -77,14 +80,8 @@ Through these dashboards and certifications, I demonstrate I can turn business d
 I would use Excel for smaller calculations that require close review and for creating calculated columns that can be referenced later. I would use Tableau for polished exploratory dashboards and presentations where visual storytelling is key. I would use Power BI for reports that need dynamic use of data, cross-filtering, and drill-down, something that can be constantly tailored to a specific view. 
 My remaining gap is that I have not yet maintained a Power BI report that other employees rely on over time. I would close it by maintaining a report built from public data such as Southwest flight scheduling, where I document refreshes and adjust it based on user feedback or any additional information the business might need. 
 
-The assignment Card Portfolio Review intends to answer which non-contactless cards should Bear Down Bank prioritize for early replacement based on Renee Castillo's year-end budget to replace non-contactless cards before they expire. [This is the Dashboard](https://public.tableau.com/views/CardPortfolioReview_17923873976990/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). 
-If I were doing this assignment again, I would shift my focus towards the clients that need the change the most, considering other factors such as usage, generation, etc.
 
-The assignment Card Growth Analysis (Wildcat Rewards Offer) wants to answer which group should receive the Wildcat Rewards pilot mailing, and how many of its customers qualify at the approved 670 FICO cutoff. [This is the dashboard](https://public.tableau.com/views/CardGrowthAnalysis_17927401550830/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-If I did it again, I would explore further how counts could change if the FICO cutoff changed, just to add more depth to the analysis.
-
-
-##Adobe Express Certiifications and Samples
+## Adobe Express Certiifications and Samples
 
 Nov 2, 2026 · Data Storytelling with Adobe Express
 Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions: raise the Inside Sales eligibility threshold to $4,000 and move the 264 accounts with $2,000–$3,999 in revenue to Self-Serve.
