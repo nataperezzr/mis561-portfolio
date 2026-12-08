@@ -59,6 +59,7 @@ This portfolio showcases my experience using Tableau, Excel, Power BI, Adobe Exp
 This includes other  projects from my Data Visualization course. 
 
 **Southwest Office Solutions – Profitability Analysis:** Analyzed profitability across product subcategories and geographic regions to identify opportunities for margin recovery. [This is the Dashboard](https://public.tableau.com/app/profile/natalia3739/viz/E-CommerceProfitabilityAnalysis_17893370876800/ExploratoryDashboard)
+
 If I were doing this again, I would have spent more time reading through the data to understand where inconsistencies were coming from.
 
 **IMDb Movie Industry Analysis:** Analyzed whether non-English-language movies earn ratings and engagement comparable to English-language movies, and identified growing languages. [View dashboard](https://public.tableau.com/app/profile/natalia3739/viz/DataPlusMoviesAnalysis_17952477705010/DataMoviesIMDBDashboard)
