@@ -1,5 +1,61 @@
-# mis561-portfolio
-Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express and various AI tools.
+# Natalia Perez Rojas | MIS561 Portfolio
+
+## About Me
+
+I am a graduate student at the University of Arizona's Eller College of Management with a BSBA in Management Information Systems and Marketing, currently pursuing a MS in Management of Information Systems.
+My interests include technology consulting, business analytics, and data visualization, with a focus on transforming complex data into actionable business recommendations. 
+I plan to go into Technology Consulting following my graduation in May 2027.
+
+This portfolio showcases my experience using Tableau, Excel, Power BI, Adobe Express, and generative AI to support data-driven decision-making.
+
+[Tableau Public](https://public.tableau.com/app/profile/natalia3739) | [LinkedIn](https://www.linkedin.com/in/natalia-perez-rojas/)
+
+
+## Featured Work
+
+### Pilot the Wildcat Rewards offer in Texas: 68 customers qualify
+
+**Client:** Bear Down Bank  
+**For:** Jordan Ellis, VP of Card Growth  
+**Decision:** Which customer group should receive the Wildcat Rewards Card pilot mailing?
+
+**Recommendation:** Launch the pilot mailing in Texas, where 68 customers qualify, representing 42.77% of the state's customers. Eligibility is based on a minimum FICO score of 670, a debt-to-income ratio below 2.0, and no existing Bear Down Bank credit card.
+
+**Built with:** Tableau (parameters, FIXED LOD calculations, calculated fields, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/natalia3739/viz/CardGrowthAnalysis_17927401550830/ExploratoryDashboard)
+
+---
+
+### Prioritize 440 non-contactless cards for early replacement at a cost of $3,520
+
+**Client:** Bear Down Bank  
+**For:** Renee Castillo, Director of Card Operations  
+**Decision:** Which non-contactless cards should be prioritized for early replacement?
+
+**Recommendation:** Replace 440 non-contactless cards that expire more than six months from the analysis date, at a total cost of $3,520. Allow the remaining 1,253 non-contactless cards expiring within six months to follow their regular renewal cycle, avoiding $10,024 in additional early-replacement costs.
+
+**Built with:** Tableau (calculated fields, geographic analysis, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/natalia3739/viz/CardPortfolioReview_17923873976990/ExploratoryDash) 
+
+---
+
+### Raise the Inside Sales eligibility threshold to $4,000
+
+**Client:** Southwest Office Solutions  
+**For:** Marcus Reyes, VP of Sales  
+**Decision:** How should the account service policy change for FY2026?
+
+**Recommendation:** Raise the Inside Sales eligibility threshold to $4,000 and transition 264 accounts generating $2,000–$3,999 in revenue to Self-Serve. These accounts generated a combined net loss of $40,357, compared to a positive net contribution of $23,535 from accounts generating $4,000–$5,999 in revenue.
+
+**Built with:** Tableau (calculated fields, account segmentation, profitability analysis, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/OrderAnalysis_17897558117740/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+
+##More Work
+This includes other  projects from my Data Visualization course. 
 
 The assignment Initial E-Commerce Profitability Analysis, developing a basic profitability set of dashboards and explaining my design. [This is the Dashboard](https://public.tableau.com/app/profile/natalia3739/viz/E-CommerceProfitabilityAnalysis_17893370876800/ExploratoryDashboard)
 If I were doing this again, I would have spent more time reading through the data to understand where inconsistencies were coming from.
@@ -27,6 +83,9 @@ If I were doing this assignment again, I would shift my focus towards the client
 The assignment Card Growth Analysis (Wildcat Rewards Offer) wants to answer which group should receive the Wildcat Rewards pilot mailing, and how many of its customers qualify at the approved 670 FICO cutoff. [This is the dashboard](https://public.tableau.com/views/CardGrowthAnalysis_17927401550830/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 If I did it again, I would explore further how counts could change if the FICO cutoff changed, just to add more depth to the analysis.
 
+
+##Adobe Express Certiifications and Samples
+
 Nov 2, 2026 · Data Storytelling with Adobe Express
 Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions: raise the Inside Sales eligibility threshold to $4,000 and move the 264 accounts with $2,000–$3,999 in revenue to Self-Serve.
 
@@ -47,7 +106,6 @@ Toughest objection: "Moving 264 accounts to Self-Serve could cost Southwest cust
 AI use: Claude (Anthropic, Claude Sonnet 5.5) feedback on slide wording and small grammar or positioning errors, November 12, 2026. Adobe Firefly: None. 
 
 Training completed: November 11th, 2026. [This is my badge](https://www.credly.com/badges/394b696e-73ba-4c78-8a62-9e87cf69f89d/public_url)
-
 
 
 November 21, 2026 · Brand Standard Application in Tableau
