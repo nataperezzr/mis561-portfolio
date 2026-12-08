@@ -57,11 +57,10 @@ This portfolio showcases my experience using Tableau, Excel, Power BI, Adobe Exp
 ## More Work
 This includes other  projects from my Data Visualization course. 
 
-The assignment Initial E-Commerce Profitability Analysis, developing a basic profitability set of dashboards and explaining my design. [This is the Dashboard](https://public.tableau.com/app/profile/natalia3739/viz/E-CommerceProfitabilityAnalysis_17893370876800/ExploratoryDashboard)
+**Southwest Office Solutions – Profitability Analysis:** Analyzed profitability across product subcategories and geographic regions to identify opportunities for margin recovery. [This is the Dashboard](https://public.tableau.com/app/profile/natalia3739/viz/E-CommerceProfitabilityAnalysis_17893370876800/ExploratoryDashboard)
 If I were doing this again, I would have spent more time reading through the data to understand where inconsistencies were coming from.
 
-The assignment Account Profitability and Service Tiers, creating a set of dashboards and providing a recommendation for rebuilding the account service policy for FY2026. [This is the Dashboard](https://public.tableau.com/views/OrderAnalysis_17897558117740/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-If I were doing this again, I would have tried to get more information on Inside Sales by creating more calculated fields to understand it's behavior better.
+**IMDb Movie Industry Analysis:** Analyzed whether non-English-language movies earn ratings and engagement comparable to English-language movies, and identified growing languages. [View dashboard](https://public.tableau.com/app/profile/natalia3739/viz/DataPlusMoviesAnalysis_17952477705010/DataMoviesIMDBDashboard)
 
 
 ## Power BI Certifications and Visualizations
@@ -73,9 +72,8 @@ MIS561, Introduction to DAX Certification, Completed September 30th:
 https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 When working on my Introduction to DAX Certification, I realized how Power BI can automatically generate expressions for some calculations through Quick Measures. A good example is the quarter-over-quarter change card I created for TotalSales during training. In previous assignments, I had to build calculations manually in Excel or Tableau instead of having the program generate the logic for me. Next time, I would use Power BI for a calculation like this because Quick Measures saves time when trying to compare patterns in the data.
 
-MIS561, Introduction to Data Visualization in Power BI, completed October 7th
+MIS561, Introduction to Data Visualization in Power BI, completed October 7th:
 https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-Dear Sarah, 
 Through these dashboards and certifications, I demonstrate I can turn business data into clear decisions at Southwest. In Flex 4, I found that Inside Sales accounts with $2,000–$3,999 in revenue had a combined net contribution of negative $40,357. I would rebuild that view in Power BI with conditional formatting that highlights the loss-making revenue group, so it is almost immediate for Marcus to identify the accounts affected by a higher eligibility threshold. Likewise, in Flex 6, I used the Quick Measure feature in Power BI to analyze the quarter-over-quarter TotalSales changes with data ranging from 2017 to 2020, visualized through a line and clustered column chart. That capability would help Southwest monitor whether sales are improving or declining without rebuilding a view for every report. 
 I would use Excel for smaller calculations that require close review and for creating calculated columns that can be referenced later. I would use Tableau for polished exploratory dashboards and presentations where visual storytelling is key. I would use Power BI for reports that need dynamic use of data, cross-filtering, and drill-down, something that can be constantly tailored to a specific view. 
 My remaining gap is that I have not yet maintained a Power BI report that other employees rely on over time. I would close it by maintaining a report built from public data such as Southwest flight scheduling, where I document refreshes and adjust it based on user feedback or any additional information the business might need. 
@@ -93,6 +91,7 @@ Design choice: I used a two-bar chart because Marcus has to decide where to draw
 Training completed: November 2nd, 2026. [This is my badge](https://www.credly.com/badges/12159091-adde-43c1-b364-0f48b6f7b4a1/public_url)
 
 
+
 Nov 11, 2026 · Product Pitch with Generative AI in Adobe Express
 
 Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve a six-week first phase to test a $4,000 Inside Sales threshold before moving 264 low revenue accounts to Self-Serve.
@@ -103,6 +102,7 @@ Toughest objection: "Moving 264 accounts to Self-Serve could cost Southwest cust
 AI use: Claude (Anthropic, Claude Sonnet 5.5) feedback on slide wording and small grammar or positioning errors, November 12, 2026. Adobe Firefly: None. 
 
 Training completed: November 11th, 2026. [This is my badge](https://www.credly.com/badges/394b696e-73ba-4c78-8a62-9e87cf69f89d/public_url)
+
 
 
 November 21, 2026 · Brand Standard Application in Tableau
