@@ -66,15 +66,13 @@ This includes other  projects from my Data Visualization course.
 ## Power BI Certifications and Visualizations
 Skills developed: DAX calculations, Quick Measures, interactive reporting, cross-filtering, and hierarchical data exploration.
 
-MIS561, Power BI Introduction Certification, Completed September 23rd: https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+MIS561, Power BI Introduction Certification, Completed September 23rd. [View certificate](https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
-MIS561, Introduction to DAX Certification, Completed September 30th:
-https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+MIS561, Introduction to DAX Certification, Completed September 30th. [View certificate](https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
-MIS561, Introduction to Data Visualization in Power BI, Completed October 7th:
-https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+MIS561, Introduction to Data Visualization in Power BI, Completed October 7th. [View certificate](https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ## Adobe Express Certiifications and Samples
@@ -88,7 +86,7 @@ Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions: raise t
 
 Training completed: November 2nd, 2026. [This is my badge](https://www.credly.com/badges/12159091-adde-43c1-b364-0f48b6f7b4a1/public_url)
 
-
+----
 
 **Nov 11, 2026 · Product Pitch with Generative AI in Adobe Express**
 
