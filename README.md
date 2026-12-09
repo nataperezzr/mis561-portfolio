@@ -67,14 +67,14 @@ This includes other  projects from my Data Visualization course.
 
 ## Power BI Certifications and Visualizations
 Skills developed: DAX calculations, Quick Measures, interactive reporting, cross-filtering, and hierarchical data exploration.
+[View certificates](https://github.com/nataperezzr/mis561-portfolio/tree/main/power-bi)
 
-MIS561, Power BI Introduction Certification, Completed September 23rd. [View certificate](https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+MIS561, Power BI Introduction Certification, Completed September 23rd. 
 
+MIS561, Introduction to DAX Certification, Completed September 30th. 
 
-MIS561, Introduction to DAX Certification, Completed September 30th. [View certificate](https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+MIS561, Introduction to Data Visualization in Power BI, Completed October 7th. 
 
-
-MIS561, Introduction to Data Visualization in Power BI, Completed October 7th. [View certificate](https://public.tableau.com/views/PowerBITrainingCertifications_17902012406040/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ## Adobe Express Certiifications and Samples
