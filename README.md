@@ -89,7 +89,7 @@ Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions: raise t
 
 Training completed: November 2nd, 2026. [This is my badge](https://www.credly.com/badges/12159091-adde-43c1-b364-0f48b6f7b4a1/public_url)
 
-----
+
 
 **Nov 11, 2026 · Product Pitch with Generative AI in Adobe Express**
 
@@ -99,6 +99,12 @@ Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve a six-
 
 Training completed: November 11th, 2026. [This is my badge](https://www.credly.com/badges/394b696e-73ba-4c78-8a62-9e87cf69f89d/public_url)
 
+
+## How I Use AI
+
+I use generative AI tools such as ChatGPT and Claude to critique dashboard designs, troubleshoot technical issues, and improve the clarity of my written communication. I evaluate AI-generated suggestions against business objectives and data visualization principles rather than accepting them automatically. I independently verify my calculations, findings, and recommendations to ensure the accuracy of my analysis.
+
+[View AI Fluency certification](https://github.com/nataperezzr/mis561-portfolio/blob/main/ai/AI%20certificate.pdf)
 
 
 
